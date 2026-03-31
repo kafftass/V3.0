@@ -1,0 +1,19 @@
+arduino-libraries/NTPClient@^3.2.1
+adafruit/Adafruit MCP23017 Arduino Library@^2.3.2
+Dusk2Dawn
+knolleary/PubSubClient@^2.8
+adafruit/Adafruit AHTX0
+syafiqlim/ESP32_MySQL@^0.1.0
+robtillaart/PCF8575@^0.2.3
+peterus/ESP-FTP-Server-Lib@^0.14.1
+thingpulse/ESP8266 and ESP32 OLED driver for SSD1306 displays @ ^4.6.1
+adafruit/Adafruit ADS1X15@^2.5.0
+nrf24/RF24
+xreef/PCF8574 library
+paulstoffregen/Time@^1.6.1
+adafruit/RTClib@^2.1.4
+kiryanenko/SimpleTimer@^1.0.0
+m5stack/M5Atomic-EchoBase@^1.0.1
+adafruit/ENS160 - Adafruit Fork
+OneWire
+siara-cc/Sqlite3Esp32@^2.5
